@@ -1,0 +1,18 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+  injectWorkspacePackages: true
+
+importers:
+
+  .: {}
+
+  bin:
+    dependencies:
+      lib:
+        specifier: workspace:*
+        version: link:../lib
+
+  lib: {}

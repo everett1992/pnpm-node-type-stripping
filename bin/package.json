@@ -1,0 +1,9 @@
+{
+  "name": "bin",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": "./index.ts",
+  "dependencies": {
+    "lib": "workspace:*"
+  }
+}
